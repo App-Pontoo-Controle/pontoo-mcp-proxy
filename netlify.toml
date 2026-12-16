@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/*"
+  to = "https://edgxhpqjmlxhyghmknkw.supabase.co/functions/v1/mcp-pontoo/:splat"
+  status = 200
+  force = true
